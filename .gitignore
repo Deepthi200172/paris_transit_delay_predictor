@@ -1,0 +1,101 @@
+# -------------------------------
+# 🧠 Python & Environment
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+env/
+*.bak
+
+# -------------------------------
+# 📦 Conda / Virtual Environment
+# -------------------------------
+*.conda
+*.lock
+*.yaml
+*.yml
+*.toml
+*.txt~
+*.swp
+*.swo
+
+# -------------------------------
+# 🧩 Jupyter / IPython
+# -------------------------------
+.ipynb_checkpoints
+*.ipynb
+notebooks/.ipynb_checkpoints/
+
+# -------------------------------
+# 🗂️ Data & Logs
+# -------------------------------
+data/
+logs/
+output/
+results/
+*.csv
+*.parquet
+*.json
+*.log
+
+# -------------------------------
+# 🧰 Build / System / Cache
+# -------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sqlite3
+*.db
+*.log
+*.tmp
+*.bak
+*.orig
+
+# -------------------------------
+# 🐳 Docker
+# -------------------------------
+*.tar
+docker-compose.override.yml
+docker-compose.yml
+
+# -------------------------------
+# 🚀 Node / Frontend (if any)
+# -------------------------------
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# -------------------------------
+# 🔐 Secrets
+# -------------------------------
+*.key
+*.pem
+*.crt
+secrets.env
+.env.local
+.env.production
+token.json
+
+# -------------------------------
+# ✅ Keep important artifacts
+# -------------------------------
+!artifacts/
+!artifacts/model.pt
+!artifacts/encoder.joblib
+!artifacts/scaler.joblib
+
+# -------------------------------
+# ⚙️ Misc
+# -------------------------------
+__MACOSX/
+*.zip
+*.tar.gz
